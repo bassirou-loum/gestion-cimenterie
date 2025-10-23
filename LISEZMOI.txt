@@ -1,0 +1,82 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                                                                   ║
+║     APPLICATION DE SUIVI DE PRODUCTION - CIMENTERIE              ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+DÉMARRAGE RAPIDE
+================
+
+1. INSTALLER LES DÉPENDANCES
+   → Double-cliquez sur: install.bat
+
+2. DÉMARRER L'APPLICATION
+   → Double-cliquez sur: start.bat
+
+3. ACCÉDER À L'APPLICATION
+   → Navigateur: http://localhost:3000
+   → Créez un compte via "S'inscrire"
+
+PRÉREQUIS
+=========
+✓ Node.js installé (v14 ou supérieur)
+✓ MongoDB installé et en cours d'exécution
+✓ Connexion Internet pour installer les dépendances
+
+STRUCTURE DU PROJET
+===================
+📁 backend/          → Serveur API Node.js + Express
+📁 frontend/         → Application React
+📄 README.md         → Documentation complète
+📄 GUIDE_DEMARRAGE.md → Guide de démarrage détaillé
+📄 install.bat       → Installation automatique
+📄 start.bat         → Démarrage automatique
+
+FONCTIONNALITÉS
+===============
+✓ Dashboard avec statistiques en temps réel
+✓ Gestion de la production (par ligne, shift, type de ciment)
+✓ Gestion des stocks de matières premières
+✓ Suivi des arrêts de production
+✓ Système d'authentification sécurisé
+✓ Gestion des rôles (Admin, Superviseur, Opérateur)
+
+TECHNOLOGIES
+============
+Backend:  Node.js, Express, MongoDB, JWT
+Frontend: React, React Router, Axios
+
+PORTS
+=====
+Backend API: http://localhost:5000
+Frontend:    http://localhost:3000
+
+AIDE
+====
+Consultez les fichiers suivants pour plus d'informations:
+→ README.md pour la documentation complète
+→ GUIDE_DEMARRAGE.md pour le guide pas à pas
+
+DÉPANNAGE
+=========
+❌ Si MongoDB ne démarre pas:
+   → Vérifiez que MongoDB est installé
+   → Windows: net start MongoDB
+
+❌ Si le port 5000 est occupé:
+   → Modifiez PORT dans backend/.env
+
+❌ Si "module not found":
+   → Réexécutez install.bat
+
+SUPPORT
+=======
+Pour toute question, consultez la documentation ou contactez
+l'équipe de développement.
+
+═══════════════════════════════════════════════════════════════════
+
+           Développé pour le suivi de production
+                     de la Cimenterie
+
+═══════════════════════════════════════════════════════════════════
